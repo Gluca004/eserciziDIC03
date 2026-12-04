@@ -18,8 +18,6 @@ public class AttoriPreferitiTest {
 		
 		System.out.println();
 		
-		mieiAttori.replaceAttore("Leonardo DiCaprio");
-		
 		for (int i = 0; i < mieiAttori.attori.size(); i++) {
 		}
 		
