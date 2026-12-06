@@ -7,7 +7,7 @@ public class VacanzeTest {
 		Vacanze mieVacanze = new Vacanze();
 		mieVacanze.setVacanze();
 		
-		mieVacanze.anniDiServizio = 1;
+		mieVacanze.anniDiServizio = -1;
 		mieVacanze.mostraGiorniVacanze();
 		mieVacanze.anniDiServizio = 5;
 		mieVacanze.mostraGiorniVacanze();

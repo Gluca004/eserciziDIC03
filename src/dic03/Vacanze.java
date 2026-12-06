@@ -15,22 +15,19 @@ public class Vacanze {
 	
 	public void mostraGiorniVacanze() {
 		if (anniDiServizio >= 1 && anniDiServizio < 4) {
-			if (anniDiServizio == 1) {
-				System.out.println("Lavori da: " + anniDiServizio + " anno");
-				System.out.println("Hai diritto a: " + giorniVacanze[1] + " giorni di ferie");
-			} else {
-				System.out.println("Lavori da: " + anniDiServizio + " anni");
-				System.out.println("Hai diritto a: " + giorniVacanze[1] + " giorni di ferie");
-			}
-		} else if (anniDiServizio >= 4 && anniDiServizio <= 5 ) {
-			System.out.println("Lavori da: " + anniDiServizio + " anni");
+			System.out.println("Hai diritto a: " + giorniVacanze[1] + " giorni di ferie");
+			
+		} else if (anniDiServizio == 4 || anniDiServizio == 5 ) {
 			System.out.println("Hai diritto a: " + giorniVacanze[2] + " giorni di ferie");
+			
 		} else if (anniDiServizio > 5) {
-			System.out.println("Lavori da: " + anniDiServizio + " anni");
 			System.out.println("Hai diritto a: " + giorniVacanze[3] + " giorni di ferie");
-		} else {
-			System.out.println("Lavori da: " + anniDiServizio + " anni");
+			
+		} else if (anniDiServizio == 0) {
 			System.out.println("Hai diritto a: " + giorniVacanze[0] + " giorni di ferie");
+		
+		} else {
+			System.out.println("valore incorretto");
 		}
 	}
 }
