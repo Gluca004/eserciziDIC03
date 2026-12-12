@@ -11,18 +11,12 @@ public class AttoriPreferitiTest {
 		mieiAttori.attori.add("Bradley Cooper");
 		mieiAttori.attori.add("Emma Stone");
 		
-		for (int i = 0; i < mieiAttori.attori.size(); i++) {
-		}
-		
 		mieiAttori.stampaLista();
 		
 		System.out.println();
 		
 		mieiAttori.attori.remove("Leonardo DiCaprio");
 		mieiAttori.attori.add(3, "Leonardo DiCaprio");
-		
-		for (int i = 0; i < mieiAttori.attori.size(); i++) {
-		}
 		
 		mieiAttori.stampaLista();
 		
